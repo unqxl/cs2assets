@@ -321,6 +321,166 @@
     "econ/default_generated/weapon_knife_flip_aq_forced_knife_medium": {
       "tries": 2,
       "lastTry": 1795866413891
+    },
+    "econ/default_generated/weapon_knife_flip_aq_forced_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953417167
+    },
+    "econ/default_generated/weapon_knife_flip_aq_oiled_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953418739
+    },
+    "econ/default_generated/weapon_knife_flip_aq_oiled_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953420313
+    },
+    "econ/default_generated/weapon_knife_flip_aq_oiled_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953421886
+    },
+    "econ/default_generated/weapon_knife_flip_hy_ddpat_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953423469
+    },
+    "econ/default_generated/weapon_knife_flip_hy_ddpat_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953425045
+    },
+    "econ/default_generated/weapon_knife_flip_hy_ddpat_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953426616
+    },
+    "econ/default_generated/weapon_knife_flip_hy_forest_boreal_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953428191
+    },
+    "econ/default_generated/weapon_knife_flip_hy_forest_boreal_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953429759
+    },
+    "econ/default_generated/weapon_knife_flip_hy_forest_boreal_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953431363
+    },
+    "econ/default_generated/weapon_knife_flip_hy_webs_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953432934
+    },
+    "econ/default_generated/weapon_knife_flip_hy_webs_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953434505
+    },
+    "econ/default_generated/weapon_knife_flip_hy_webs_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953436075
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_aq_blued_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953437647
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_aq_blued_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953439220
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_aq_blued_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953440837
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_aq_forced_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953442409
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_aq_forced_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953443985
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_aq_forced_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953445560
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_hy_ddpat_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953447131
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_hy_ddpat_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953448699
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_hy_ddpat_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953450271
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_hy_forest_boreal_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953451842
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_hy_forest_boreal_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953453418
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_hy_forest_boreal_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953454989
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_hy_webs_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953456556
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_hy_webs_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953458131
+    },
+    "econ/default_generated/weapon_knife_gypsy_jackknife_hy_webs_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953459713
+    },
+    "econ/default_generated/weapon_knife_kukri_aq_blued_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953461294
+    },
+    "econ/default_generated/weapon_knife_kukri_aq_blued_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953462886
+    },
+    "econ/default_generated/weapon_knife_kukri_aq_blued_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953464472
+    },
+    "econ/default_generated/weapon_knife_m9_bayonet_aq_blued_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953466080
+    },
+    "econ/default_generated/weapon_knife_m9_bayonet_aq_blued_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953467678
+    },
+    "econ/default_generated/weapon_knife_m9_bayonet_aq_blued_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953469286
+    },
+    "econ/default_generated/weapon_knife_outdoor_aq_blued_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953470862
+    },
+    "econ/default_generated/weapon_knife_outdoor_aq_blued_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953472438
+    },
+    "econ/default_generated/weapon_knife_outdoor_aq_blued_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953474006
+    },
+    "econ/default_generated/weapon_knife_outdoor_aq_forced_knife_light": {
+      "tries": 1,
+      "lastTry": 1795953475583
+    },
+    "econ/default_generated/weapon_knife_outdoor_aq_forced_knife_medium": {
+      "tries": 1,
+      "lastTry": 1795953477155
+    },
+    "econ/default_generated/weapon_knife_outdoor_aq_forced_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1795953478760
     }
   }
 }
