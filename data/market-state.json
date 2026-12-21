@@ -1,6 +1,6 @@
 {
-  "cooldownUntil": 1797608211940,
-  "failures": 21,
+  "cooldownUntil": 1797870963324,
+  "failures": 22,
   "items": {
     "econ/tournaments/singapore2026/singapore2026_pass": {
       "tries": 4,
@@ -481,6 +481,142 @@
     "econ/default_generated/weapon_knife_outdoor_aq_forced_knife_heavy": {
       "tries": 3,
       "lastTry": 1797758678282
+    },
+    "econ/default_generated/weapon_knife_outdoor_hy_ddpat_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849309154
+    },
+    "econ/default_generated/weapon_knife_outdoor_hy_ddpat_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849310731
+    },
+    "econ/default_generated/weapon_knife_outdoor_hy_ddpat_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849312377
+    },
+    "econ/default_generated/weapon_knife_outdoor_hy_forest_boreal_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849313988
+    },
+    "econ/default_generated/weapon_knife_outdoor_hy_forest_boreal_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849315589
+    },
+    "econ/default_generated/weapon_knife_outdoor_hy_forest_boreal_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849317196
+    },
+    "econ/default_generated/weapon_knife_outdoor_hy_webs_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849318765
+    },
+    "econ/default_generated/weapon_knife_outdoor_hy_webs_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849320335
+    },
+    "econ/default_generated/weapon_knife_outdoor_hy_webs_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849321928
+    },
+    "econ/default_generated/weapon_knife_skeleton_aq_blued_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849323503
+    },
+    "econ/default_generated/weapon_knife_skeleton_aq_blued_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849325080
+    },
+    "econ/default_generated/weapon_knife_skeleton_aq_blued_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849326757
+    },
+    "econ/default_generated/weapon_knife_skeleton_aq_forced_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849328354
+    },
+    "econ/default_generated/weapon_knife_skeleton_aq_forced_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849329924
+    },
+    "econ/default_generated/weapon_knife_skeleton_aq_forced_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849331506
+    },
+    "econ/default_generated/weapon_knife_skeleton_aq_oiled_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849333079
+    },
+    "econ/default_generated/weapon_knife_skeleton_aq_oiled_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849334660
+    },
+    "econ/default_generated/weapon_knife_skeleton_aq_oiled_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849336243
+    },
+    "econ/default_generated/weapon_knife_skeleton_hy_ddpat_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849337819
+    },
+    "econ/default_generated/weapon_knife_skeleton_hy_ddpat_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849339390
+    },
+    "econ/default_generated/weapon_knife_skeleton_hy_ddpat_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849340972
+    },
+    "econ/default_generated/weapon_knife_skeleton_hy_forest_boreal_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849342600
+    },
+    "econ/default_generated/weapon_knife_skeleton_hy_forest_boreal_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849344171
+    },
+    "econ/default_generated/weapon_knife_skeleton_hy_forest_boreal_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849345751
+    },
+    "econ/default_generated/weapon_knife_skeleton_hy_webs_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849347335
+    },
+    "econ/default_generated/weapon_knife_skeleton_hy_webs_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849348930
+    },
+    "econ/default_generated/weapon_knife_skeleton_hy_webs_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849350577
+    },
+    "econ/default_generated/weapon_knife_stiletto_aq_blued_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849352164
+    },
+    "econ/default_generated/weapon_knife_stiletto_aq_blued_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849353741
+    },
+    "econ/default_generated/weapon_knife_stiletto_aq_blued_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849355323
+    },
+    "econ/default_generated/weapon_knife_stiletto_aq_forced_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849356909
+    },
+    "econ/default_generated/weapon_knife_stiletto_aq_forced_knife_medium": {
+      "tries": 1,
+      "lastTry": 1797849358493
+    },
+    "econ/default_generated/weapon_knife_stiletto_aq_forced_knife_heavy": {
+      "tries": 1,
+      "lastTry": 1797849360107
+    },
+    "econ/default_generated/weapon_knife_stiletto_aq_oiled_knife_light": {
+      "tries": 1,
+      "lastTry": 1797849361743
     }
   }
 }
