@@ -779,28 +779,164 @@
       "lastTry": 1798107885130
     },
     "econ/default_generated/weapon_knife_ursus_hy_forest_boreal_knife_heavy": {
-      "tries": 1,
-      "lastTry": 1798020038589
+      "tries": 2,
+      "lastTry": 1798194757224
     },
     "econ/default_generated/weapon_knife_ursus_hy_webs_knife_light": {
-      "tries": 1,
-      "lastTry": 1798020040185
+      "tries": 2,
+      "lastTry": 1798194758782
     },
     "econ/default_generated/weapon_knife_ursus_hy_webs_knife_medium": {
-      "tries": 1,
-      "lastTry": 1798020041791
+      "tries": 2,
+      "lastTry": 1798194760349
     },
     "econ/default_generated/weapon_knife_ursus_hy_webs_knife_heavy": {
-      "tries": 1,
-      "lastTry": 1798020043377
+      "tries": 2,
+      "lastTry": 1798194761923
     },
     "econ/stickers/community/fruits_veggies/paper_nana_strike": {
-      "tries": 1,
-      "lastTry": 1798020044963
+      "tries": 2,
+      "lastTry": 1798194763465
     },
     "econ/stickers/community/fruits_veggies/paper_agent_kucumber": {
+      "tries": 2,
+      "lastTry": 1798194765003
+    },
+    "econ/stickers/community/fruits_veggies/paper_box_logo": {
       "tries": 1,
-      "lastTry": 1798020046553
+      "lastTry": 1798194766575
+    },
+    "econ/stickers/community/fruits_veggies/paper_dont_cry": {
+      "tries": 1,
+      "lastTry": 1798194768122
+    },
+    "econ/stickers/community/fruits_veggies/paper_fresh_cut": {
+      "tries": 1,
+      "lastTry": 1798194769660
+    },
+    "econ/stickers/community/fruits_veggies/paper_from_the_source": {
+      "tries": 1,
+      "lastTry": 1798194771250
+    },
+    "econ/stickers/community/fruits_veggies/paper_heckler": {
+      "tries": 1,
+      "lastTry": 1798194772811
+    },
+    "econ/stickers/community/fruits_veggies/paper_lemin": {
+      "tries": 1,
+      "lastTry": 1798194774368
+    },
+    "econ/stickers/community/fruits_veggies/paper_peekle": {
+      "tries": 1,
+      "lastTry": 1798194775931
+    },
+    "econ/stickers/community/fruits_veggies/paper_pungent_comms": {
+      "tries": 1,
+      "lastTry": 1798194777467
+    },
+    "econ/stickers/community/fruits_veggies/paper_radish_k": {
+      "tries": 1,
+      "lastTry": 1798194779006
+    },
+    "econ/stickers/community/fruits_veggies/paper_scratch_n_whiff": {
+      "tries": 1,
+      "lastTry": 1798194780577
+    },
+    "econ/stickers/community/fruits_veggies/glitter_aceberry": {
+      "tries": 1,
+      "lastTry": 1798194782121
+    },
+    "econ/stickers/community/fruits_veggies/glitter_apple_a_day": {
+      "tries": 1,
+      "lastTry": 1798194783694
+    },
+    "econ/stickers/community/fruits_veggies/holo_juice_box": {
+      "tries": 1,
+      "lastTry": 1798194785238
+    },
+    "econ/stickers/community/fruits_veggies/holo_knife_streak": {
+      "tries": 1,
+      "lastTry": 1798194786777
+    },
+    "econ/stickers/community/fruits_veggies/holo_from_the_vine": {
+      "tries": 1,
+      "lastTry": 1798194788329
+    },
+    "econ/stickers/community/fruits_veggies/holo_hot_pepper": {
+      "tries": 1,
+      "lastTry": 1798194789883
+    },
+    "econ/stickers/community/fruits_veggies/holo_quality_control": {
+      "tries": 1,
+      "lastTry": 1798194791429
+    },
+    "econ/stickers/community/fruits_veggies/holo_ultra_fruity": {
+      "tries": 1,
+      "lastTry": 1798194792972
+    },
+    "econ/stickers/community/fruits_veggies/foil_banana_face": {
+      "tries": 1,
+      "lastTry": 1798194794507
+    },
+    "econ/stickers/community/fruits_veggies/foil_modern_art": {
+      "tries": 1,
+      "lastTry": 1798194796067
+    },
+    "econ/stickers/community/fruits_veggies/foil_dragon_fruit": {
+      "tries": 1,
+      "lastTry": 1798194797635
+    },
+    "econ/stickers/community/fruits_veggies/foil_early_bird": {
+      "tries": 1,
+      "lastTry": 1798194799177
+    },
+    "econ/stickers/community/fruits_veggies/foil_fruit_fly": {
+      "tries": 1,
+      "lastTry": 1798194800734
+    },
+    "econ/stickers/community/fruits_veggies/lenticular_pineapple_pizza": {
+      "tries": 1,
+      "lastTry": 1798194802285
+    },
+    "econ/stickers/community/fruits_veggies/lenticular_pepper_gauge": {
+      "tries": 1,
+      "lastTry": 1798194803828
+    },
+    "econ/stickers/community/auto_racing/paper_blaze_breeze": {
+      "tries": 1,
+      "lastTry": 1798194805383
+    },
+    "econ/stickers/community/auto_racing/paper_bomb_on_board": {
+      "tries": 1,
+      "lastTry": 1798194806921
+    },
+    "econ/stickers/community/auto_racing/paper_boreal_blast": {
+      "tries": 1,
+      "lastTry": 1798194808460
+    },
+    "econ/stickers/community/auto_racing/paper_bhop_hydraulics": {
+      "tries": 1,
+      "lastTry": 1798194810011
+    },
+    "econ/stickers/community/auto_racing/paper_racing_flag": {
+      "tries": 1,
+      "lastTry": 1798194811557
+    },
+    "econ/stickers/community/auto_racing/paper_defusal_sprint": {
+      "tries": 1,
+      "lastTry": 1798194813101
+    },
+    "econ/stickers/community/auto_racing/paper_killometer": {
+      "tries": 1,
+      "lastTry": 1798194814653
+    },
+    "econ/stickers/community/auto_racing/paper_roentgen_raceclub": {
+      "tries": 1,
+      "lastTry": 1798194816195
+    },
+    "econ/stickers/community/auto_racing/paper_run_boost": {
+      "tries": 1,
+      "lastTry": 1798194817753
     }
   }
 }
